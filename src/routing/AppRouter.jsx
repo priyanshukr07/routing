@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { lazy } from 'react'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import HomepageLayout from './layouts/HomepageLayout'
 import Men from './pages/Men'
@@ -10,8 +10,10 @@ import Menslayout from './layouts/MensLayout'
 import ViewMore from './components/ViewMore'
 import Login from './pages/Login'
 import Signup from './pages/Signup'
-import Notification from './pages/Notification'
-import Profile from './pages/Profile'
+// import Notification from './pages/Notification'
+const Notification =lazy(()=> import('./pages/Notification'))
+// import Profile from './pages/Profile'
+const Profile =lazy(()=> import('./pages/Profile'))
 
 
 const AppRouter = () => {
